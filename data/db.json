@@ -1,0 +1,54 @@
+{
+  "chats": {
+    "-1002379901469": {
+      "mode": "ketat",
+      "log_enabled": true,
+      "whitelist": [],
+      "badwords": [],
+      "welcome": {
+        "enabled": false,
+        "text": "Selamat datang {user}!"
+      }
+    },
+    "6785784859": {
+      "mode": "ketat",
+      "log_enabled": true,
+      "whitelist": [],
+      "badwords": [],
+      "welcome": {
+        "enabled": true,
+        "text": "[👋 Welcome Amr to *Ngabers United⚡⚡*\n\n⚜️ GROUP RULES ⚜️\n☞ No racism or racial bias allowed\n☞ No excessive toxicity allowed\n☞ No wars or riots allowed\n☞ No spreading hoax news allowed\n\n😎 Just relax, as long as you're polite!\n✨ Welcome and I hope you enjoy your stay!]"
+      }
+    },
+    "-1003174537847": {
+      "mode": "bebas",
+      "log_enabled": true,
+      "whitelist": [],
+      "badwords": [],
+      "welcome": {
+        "enabled": true,
+        "text": "[hallo]"
+      }
+    },
+    "-1003090070602": {
+      "mode": "ketat",
+      "log_enabled": true,
+      "whitelist": [],
+      "badwords": [],
+      "welcome": {
+        "enabled": false,
+        "text": "Selamat datang {user}!"
+      }
+    },
+    "-5086075270": {
+      "mode": "ketat",
+      "log_enabled": true,
+      "whitelist": [],
+      "badwords": [],
+      "welcome": {
+        "enabled": false,
+        "text": "Selamat datang {user}!"
+      }
+    }
+  }
+}
